@@ -5,14 +5,9 @@ Eine simple Eieruhr: Start drücken, 5‑Minuten‑Timer läuft, danach ertönt 
 ## Features
 - 5‑Minuten‑Countdown
 - Start/Alarm am Ende
-- PWA (installierbar)
+
 
 ## Tech Stack
 - HTML, CSS, JavaScript
-- PWA (Service Worker / Manifest)
 
-## Live Demo
-- Kommt
 
-## Code
-- Kommt
